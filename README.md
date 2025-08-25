@@ -15,7 +15,6 @@ The notebook focuses on order volumes, customer behavior, restaurant performance
 - **KPI cards:** total orders, unique customers, unique restaurants, unique cities  
 - **Trends:** monthly orders, day-of-week patterns  
 - **Deep dives:** top restaurants, top categories, top cities  
-- **Visualizations:** saved in the `figures/` folder  
 
 ### Orders per Month
 ![Orders per Month](orders_per_month.png)
