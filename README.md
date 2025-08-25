@@ -18,16 +18,16 @@ The notebook focuses on order volumes, customer behavior, restaurant performance
 - **Visualizations:** saved in the `figures/` folder  
 
 ### Orders per Month
-![Orders per Month](figures/orders_per_month.png)
+![Orders per Month](orders_per_month.png)
 
 ### Top Restaurants by Orders
-![Top Restaurants](figures/top_restaurants.png)
+![Top Restaurants](top_restaurants.png)
 
 ### Top Categories by Orders
-![Top Categories](figures/top_categories.png)
+![Top Categories](top_categories.png)
 
 ### Orders by City
-![Orders by City](figures/orders_by_city.png)
+![Orders by City](orders_by_city.png)
 
 ---
 
